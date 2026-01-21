@@ -69,7 +69,7 @@
 ```bash
 # Clone the repository
 git clone https://github.com/YOUR_USERNAME/password-manager.git
-cd password-manager
+cd password_manager
 
 # Install dependencies
 pip install -r requirements.txt
